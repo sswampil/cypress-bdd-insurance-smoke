@@ -6,7 +6,7 @@ const { createEsbuildPlugin } = require('@badeball/cypress-cucumber-preprocessor
 
 module.exports = defineConfig({
   e2e: {
-    baseUrl: 'https://demo-insurance.example.com',
+    baseUrl: 'https://www.lemonade.com/',
     viewportWidth: 1920,
     viewportHeight: 1080,
     video: true,
@@ -15,9 +15,9 @@ module.exports = defineConfig({
     requestTimeout: 10000,
     responseTimeout: 10000,
     env: {
-      apiUrl: 'https://api-insurance.example.com',
-      username: 'test@insurance.com',
-      password: 'Test@123'
+      apiUrl: 'https://your-api.com',
+      username: 'test@email.com',
+      password: 'password'
     },
     async setupNodeEvents(on, config) {
       await addCucumberPreprocessorPlugin(on, config);
